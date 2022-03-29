@@ -1,3 +1,5 @@
+## Welcome to the [Better of Fabric](https://www.curseforge.com/minecraft/modpacks/better-of-fabric) wiki!
+
 Better of Fabric 2 is a Minecraft Modpack that offer one of the best Adventure, Exploration and Vanilla+ Fabric experience you can get on 1.18. You won't want to play vanilla after playing this. See this modpack as a Minecraft 2.0 concept. This modpack should work on all ranges of PCs if you lower the graphics settings. Very low-end PCs will probably won't be able to run this modpack.
 
 Most of the mods in this modpack are in an Alpha/beta version so there will definitely be some bugs. if the bugs are froms the mod, report them to the mod author, because I will probably not be able to fix them.
