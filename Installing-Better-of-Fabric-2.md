@@ -33,10 +33,20 @@ Everything should download automatically and you should see a new entry in multi
 8.
 
 # Server
+
 ## A custom server
+
 1. Go to [Better of Fabric 2 files page on curseforge](https://www.curseforge.com/minecraft/modpacks/better-of-fabric-2/files)
 2. Click on the name of the version you want to play.
 3. Scroll down. You should see an additionnal files category
 4. In this category, you will see the server pack. Click the Download Button.
 5. Once the file is downloaded, extract it and upload it on your server.
 6. To start the server, open fabric-server-{minecraft version}-{Fabric version}.jar
+
+## On Bisect Hosting
+1.
+2.
+3.
+4.
+5.
+6.
