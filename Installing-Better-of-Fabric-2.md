@@ -33,6 +33,7 @@ Everything should download automatically and you should see a new entry in multi
 8.
 
 # Server
+## A custom server
 1. Go to [Better of Fabric 2 files page on curseforge](https://www.curseforge.com/minecraft/modpacks/better-of-fabric-2/files)
 2. Click on the name of the version you want to play.
 3. Scroll down. You should see an additionnal files category
