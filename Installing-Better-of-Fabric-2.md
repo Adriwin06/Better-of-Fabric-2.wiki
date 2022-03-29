@@ -46,7 +46,7 @@ Everything should download automatically and you should see a new entry in multi
 ## On Bisect Hosting
 1.
 2.
-3.
+3. 
 4.
 5.
 6.
