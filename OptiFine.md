@@ -1,8 +1,8 @@
 OptiFine is deprecated. Iris and some other mods replacing it have much better performance without loss of quality.
 
-### Sodium https://www.curseforge.com/minecraft/mc-mods/sodium - Sodium is a free and open source fabric mod made by JellySquid that drastically increases the performance of Minecraft. Sodium utilizes modern rendering techniques along with a range of other optimizations and much more.
+### Sodium ###https://www.curseforge.com/minecraft/mc-mods/sodium - Sodium is a free and open source fabric mod made by JellySquid that drastically increases the performance of Minecraft. Sodium utilizes modern rendering techniques along with a range of other optimizations and much more.
 
-### Indium https://www.curseforge.com/minecraft/mc-mods/indium - Indium is a Sodium addon thet providing support for the Fabric Rendering API.
+### Indium ###https://www.curseforge.com/minecraft/mc-mods/indium - Indium is a Sodium addon thet providing support for the Fabric Rendering API.
 
 ### Lithium https://www.curseforge.com/minecraft/mc-mods/lithium - Lithium is a general-purpose optimization mod for Minecraft which works to improve a number of systems (game physics, mob AI, block ticking, etc) without changing any behavior
 
