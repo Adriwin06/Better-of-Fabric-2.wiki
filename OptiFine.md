@@ -1,4 +1,4 @@
-## OptiFine is deprecated. Iris and some other mods replacing it have much better performance without loss of quality.
+## OptiFine is deprecated. Iris and some other mods that replace it have much better performance without loss of quality.
 
 ### OptiFine alternatives
 
