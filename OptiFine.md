@@ -1,6 +1,4 @@
 ## Why OptiFine is not in the modpack using [OptiFabric](https://www.curseforge.com/minecraft/mc-mods/optifabric) ?
-
-**OptiFine is deprecated. Iris and some other mods that replace it have much better performance without loss of quality.**
 -------------------------------------------------------------------------
 ### Best OptiFine alternatives
 
