@@ -20,7 +20,7 @@ You may need to scroll down.
 ## [MultiMC](https://multimc.org/)
 
 1. Go to [Better of Fabric 2 files page on curseforge](https://www.curseforge.com/minecraft/modpacks/better-of-fabric-2/files)
-2. Click on the name of the top most entry, which is the latest version.
+2. Click on the name of the version you want to play.
 3. Now you should see a Download button to the right of the name.
 4. Click the Download Button
 5. Open MultiMC
@@ -32,7 +32,7 @@ Everything should download automatically and you should see a new entry in multi
 
 ## [TLauncher (cracked version)](https://tlauncher.org/en/)
 1. Go to [Better of Fabric 2 files page on curseforge](https://www.curseforge.com/minecraft/modpacks/better-of-fabric-2/files)
-2. Click on the name of the top most entry, which is the latest version.
+2. Click on the name of the version you want to play.
 3. Now you should see a Download button to the right of the name.
 4. Click the Download Button
 5.
@@ -41,3 +41,7 @@ Everything should download automatically and you should see a new entry in multi
 8.
 
 # Server
+1. Go to [Better of Fabric 2 files page on curseforge](https://www.curseforge.com/minecraft/modpacks/better-of-fabric-2/files)
+2. Click on the name of the version you want to play.
+3. Now you should see a Download button to the right of the name.
+4. Click the Download Button
