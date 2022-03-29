@@ -1,4 +1,6 @@
-OptiFine is deprecated. Iris and some other mods replacing it have much better performance without loss of quality.
+## OptiFine is deprecated. Iris and some other mods replacing it have much better performance without loss of quality.
+
+### OptiFine alternatives
 
 **Sodium :** https://www.curseforge.com/minecraft/mc-mods/sodium - Sodium is a free and open source fabric mod made by JellySquid that drastically increases the performance of Minecraft. Sodium utilizes modern rendering techniques along with a range of other optimizations and much more.
 
