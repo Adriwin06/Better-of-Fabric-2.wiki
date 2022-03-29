@@ -20,4 +20,4 @@
 
 **Colormatic :** https://www.curseforge.com/minecraft/mc-mods/colormatic - Colormatic is an independent implementation that is resource-pack-compatible with the original Custom Colors mod for Minecraft on Fabric. It is fully compatible with resource packs that use Optifine's custom colors feature. Colormatic sports almost all features of the original Custom Colors mod and adds a few of its own.
 
-**Ok Zoomer :** https://www.curseforge.com/minecraft/mc-mods/ok-zoomer - [Client Side] (Inclued in BoF) Ok Zoomer is a great replacement to Optifine's much loved zoom feature. It provide more options than optifine's zoom functionality.
+**Ok Zoomer :** https://www.curseforge.com/minecraft/mc-mods/ok-zoomer - Ok Zoomer is a great replacement to Optifine's much loved zoom feature. It provide more options than optifine's zoom functionality.
