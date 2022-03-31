@@ -1,5 +1,5 @@
 ### Minimum requirements
-`I think you will need this :`
+_I think you will need this :_
  
 **CPU :** 4 Cores/6 Threads Processor 
 
