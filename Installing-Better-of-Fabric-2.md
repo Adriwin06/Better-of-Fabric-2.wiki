@@ -23,14 +23,19 @@ Everything should download automatically and you should see a new instance in "M
 Everything should download automatically and you should see a new entry in multimc. Be sure to check you RAM Settings as well.
 
 ## [TLauncher (cracked version)](https://tlauncher.org/en/)
-1. Go to [Better of Fabric 2 files page on curseforge](https://www.curseforge.com/minecraft/modpacks/better-of-fabric-2/files)
-2. Click on the name of the version you want to play.
-3. Now you should see a Download button to the right of the name.
-4. Click the Download Button
-5.
-6.
-7.
-8.
+1. Download and Install the CurseFprge app
+2. Go to Home
+3. click on Minecraft
+4. In The top of the the window you will see a search bar. Click on it.
+5. Type in [Better of Fabric 2](https://www.curseforge.com/minecraft/modpacks/better-of-fabric-2). You may need to scroll down.
+6. Once you find it, click on the install button. If you want a specific version, click on the icon of the modpack, click on "Versions" and download the version you want.
+7. Once everything is installed, right click on the Instance and click on "Open Folder"
+8. Copy all files
+9. Go to your .minecraft (press windows + r then type %appdata% and you will see it by Default)
+10. Delete your mods folder and paste the files of the Modpack
+11. Now go to https://fabricmc.net/use/installer/ and click on "download for Windows" if you are on Windows
+12. Once it's Downloaded, launch it and install the correct version of Minecraft and Fabric (if you doesn't know wich one is required go to the CurseForge app, click on the Instance you downloaded on the step 6-7 and you will see the Minecraft and Fabric Version)
+13. Now open TLauncher and launch the new Fabric Instance
 
 # Server
 
