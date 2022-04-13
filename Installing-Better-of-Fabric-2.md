@@ -49,9 +49,5 @@ Everything should download automatically and you should see a new entry in multi
 6. To start the server, open fabric-server-{minecraft version}-{Fabric version}.jar
 
 ## On Bisect Hosting
-1.
-2.
-3. 
-4.
-5.
-6.
+Coming Soon
+For the moment use the tutorial below for a Bisect Hosting sever
