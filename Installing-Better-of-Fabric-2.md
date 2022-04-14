@@ -50,4 +50,4 @@ Everything should download automatically and you should see a new entry in multi
 
 ## On Bisect Hosting
 Coming Soon
-For the moment use the tutorial below for a Bisect Hosting sever
+For the moment use the tutorial below for a Bisect Hosting server
